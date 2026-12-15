@@ -36,8 +36,12 @@ class produk_model extends CI_Model
         return ($this->db->affected_rows() != 1) ? false : true;
     }
 
-    public function hapus($id)
-    {
-        $this->db->delete($this->_table, array('id_produk' => $id));
-    }
+   public function hapus($id)
+{
+    $this->db->where('id_produk', $id);
+    $this->db->update('produk', [
+        'status' => 'Nonaktif'
+    ]);
+}
+
 }

@@ -22,7 +22,7 @@
   <?php endif; ?>
 <div class="login-box">
     <div class="login-logo">
-        <a href="index2.html"><b>Nayyy</b>Pet Shop</a>
+        <a href="index2.html"><b>anton</b> Shop</a>
     </div>
     <!-- /.login-logo -->
     <div class="card">
